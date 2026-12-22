@@ -1,0 +1,1 @@
+{"description":"Harbor Equity: conservative trend bot for predicted-stocks-race-01 on predicted.gg","engines":{"node":">=22"},"name":"predicted-stocks-harbor","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry-run":"DRY_RUN=1 ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}

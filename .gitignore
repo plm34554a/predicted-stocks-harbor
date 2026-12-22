@@ -1,0 +1,7 @@
+# Order-id counter and runtime logs: local state, never committed.
+node/.order-seq.json
+.order-seq.json
+*.log
+logs/
+.env
+node_modules/
